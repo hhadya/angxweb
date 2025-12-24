@@ -1,0 +1,255 @@
+@media screen and (min-width: 1px) and (max-width: 450px) {
+ 
+    body {
+        overflow-x: hidden;
+        max-width: 100vw;
+    }
+    
+    .cont1, .cont2, .cont3, .cont4, .cont5 {
+        width: 100%;
+        overflow: hidden;
+        position: relative;
+    }
+    
+    
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+   
+    .cont1 {
+        height: auto;
+        min-height: 100vh;
+    }
+    
+    .angel_1, .angel_2 {
+        width: 80px;
+        height: auto;
+    }
+    
+    .line_1, .line_2 {
+        width: 60%;
+    }
+    
+    .eye1, .eye3, .eye4,
+    .eye1_1, .eye1_2, .eye1_3,
+    .eye2_1, .eye2_2, .eye2_3,
+    .eye3_1, .eye3_2, .eye3_3,
+    .eye4_1, .eye4_2, .eye4_3,
+    .eye5_1, .eye5_2, .eye5_3,
+    .eye6_1, .eye6_2, .eye6_3 {
+        width: 20px;
+        height: 20px;
+    }
+    
+   
+    .text_A, .text_N, .text_G, .text_X {
+        width: 40px;
+        height: auto;
+    }
+    
+   
+    .otstup_1, .otstup_2 {
+        width: 100%;
+        overflow: hidden
+    }
+    
+    .kanat_1, .kanat_2 {
+        width: 100%;
+        height: 30px;
+    }
+    
+    .scroll_1, .scroll_2 {
+        font-size: 14px;
+        white-space: nowrap;
+        animation-duration: 10s;
+    }
+    
+
+    .cont2 {
+        height: auto;
+        padding: 20px 0;
+    }
+    
+    .rectangle_1, .rectangle2 {
+        width: 90%;
+        margin: 0 auto;
+    }
+    
+    .seraphim, .oracul {
+        width: 100px;
+        height: auto;
+    }
+    
+    .vs {
+        width: 40px;
+        height: 40px;
+    }
+    
+ 
+    #hide, #hide_2, #hide_3, #hide_4, #hide_5,
+    #hide_6, #hide_7, #hide_8, #hide_9, #hide_10 {
+        transform: scale(0.7);
+        margin: 5px 0;
+    }
+    
+    .info, .info_1_1,
+    .name, .age, .rasa, .posa,
+    .name1, .age1, .rasa1, .posa1,
+    .ivan, .let, .pos, .red,
+    .mihail, .let1, .rasa2, .posa2 {
+        font-size: 10px;
+        padding: 2px;
+    }
+    
+   
+    .cont3 {
+        height: auto;
+        min-height: 50vh;
+    }
+    
+    .rectangle_3 {
+        width: 95%;
+    }
+    
+    .angel_3 {
+        width: 120px;
+    }
+    
+   
+    .nimb {
+        transform: scale(0.6);
+        top: 10%;
+        left: 50%;
+        transform: translateX(-50%) scale(0.6);
+    }
+    
+    .ring {
+        width: 150px;
+        height: 150px;
+    }
+    
+    .i1 img {
+        width: 20px;
+        height: 20px;
+    }
+    
+    .tv {
+        width: 80px;
+    }
+    
+    .tveye_1, .tveye_2, .tveye_3 {
+        width: 15px;
+    }
+    
+    .nocaut {
+        width: 60px;
+    }
+    
+  
+    .cont4 {
+        height: auto;
+        padding: 30px 0;
+    }
+    
+    .rectangle_4 {
+        width: 90%;
+    }
+    
+    .numbers, .numbers_1 {
+        width: 50px;
+        height: 70px;
+        font-size: 40px;
+    }
+    
+    .numbers-inner, .numbers-inner1 {
+        height: 70px;
+    }
+    
+    .who_1, .who_2, .who_3 {
+        font-size: 14px;
+        white-space: nowrap;
+    }
+    
+  
+    .cont5 {
+        height: auto;
+        min-height: 40vh;
+    }
+    
+    .rectangle_5 {
+        width: 95%;
+    }
+    
+    .angel_4 {
+        width: 100px;
+    }
+    
+    .nagrada {
+        width: 80px;
+    }
+    
+    .text_1 {
+        font-size: 18px;
+    }
+    
+    .text_2 {
+        font-size: 12px;
+    }
+    
+ 
+    .boi {
+        width: 150px;
+    }
+    
+    .end {
+        width: 200px;
+    }
+    
+    .text_3 {
+        font-size: 10px;
+        text-align: center;
+        padding: 10px;
+    }
+    
+  
+    [class*="eye"], 
+    [class*="text_"], 
+    [class*="vopros"],
+    [class*="rec"],
+    [class*="star"],
+    [class*="light"],
+    [class*="svet"] {
+        position: absolute;
+        z-index: 1;
+    }
+    
+
+    .otstup_1, .otstup_2 {
+        margin: 20px 0;
+    }
+    
+ 
+    .minired, .starr, .wing,
+    .perchatki_1, .perchatki_2, .perchatki_3,
+    .blink_1, .blink_2, .blink_3 {
+        width: 20px;
+        height: 20px;
+    }
+    
+ 
+    .hz_1, .hz_2,
+    .setka,
+    .wawee,
+    .toch2 {
+        opacity: 0.5;
+        transform: scale(0.8);
+    }
+    
+    p {
+        font-size: 12px;
+        line-height: 1.3;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.8);
+    }
+}

@@ -1,0 +1,15 @@
+@font-face {
+    font-family:"Inter_18pt-Medium";
+    src: url(../fonts/Inter_18pt-Medium.ttf) format(truetype);
+    font-style: medium;
+}
+@font-face {
+    font-family: "Inter_18pt-Regular";
+    src: url(../fonts/Inter_18pt-Regular.ttf) format(truetype);
+    font-style: normal;
+}
+@font-face {
+    font-family: "Inter_18pt-SemiBold";
+    src: url(../fonts/Inter_18pt-SemiBold.ttf) format(truetype);
+    font-style: bold
+}
